@@ -2,7 +2,7 @@
   "schema": 1,
   "reservedUsd": 37.74,
   "requests": 222,
-  "queryTurn": 73,
+  "queryTurn": 74,
   "queries": {
     "7c3cb66ff5244ce6": {
       "query": "url:github.com (demo OR playground OR \"live preview\" OR \"try it\") -is:retweet",
@@ -111452,25 +111452,31 @@
     }
   },
   "lastRun": {
-    "at": "2026-11-28T15:30:16.581Z",
-    "postsRead": 34,
-    "reservedUsd": 0.35,
+    "at": "2026-11-29T15:32:09.788Z",
+    "postsRead": 49,
+    "reservedUsd": 0.5,
     "stopped": null,
-    "candidateCount": 1739,
+    "candidateCount": 1752,
     "newCandidates": 13,
     "postLimit": 50,
     "queries": [
       {
-        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
         "endpoint": "recent",
-        "postsRead": 18,
+        "postsRead": 17,
         "newCandidates": 0
       },
       {
-        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
         "endpoint": "all",
-        "postsRead": 16,
-        "newCandidates": 13
+        "postsRead": 17,
+        "newCandidates": 10
+      },
+      {
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
+        "endpoint": "recent",
+        "postsRead": 15,
+        "newCandidates": 3
       }
     ]
   },
