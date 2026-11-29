@@ -78,7 +78,8 @@
       },
       "recent": {
         "start": "2026-11-22T15:32:56.428Z",
-        "end": "2026-11-27T16:38:38.351Z"
+        "end": "2026-11-27T16:38:38.351Z",
+        "nextToken": "b26v89c19zqg8o3juzoxg4ukfqcwcr8u4rkyxvey1movx"
       }
     },
     "a0153cbebcc5cf46": {
@@ -49190,7 +49191,7 @@
         "replies": 20,
         "quotes": 2
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z",
+      "lastSeenAt": "2026-11-29T15:32:03.664Z",
       "reason": "no_hosted_demo",
       "nextAttemptAt": "2026-10-19T19:03:56.806Z"
     },
@@ -56814,14 +56815,14 @@
       ],
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 19,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z",
+      "lastSeenAt": "2026-11-29T15:32:03.664Z",
       "entry": {
         "availability": "available",
         "full": "heygen-com/hyperframes",
@@ -110210,14 +110211,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 133,
-        "reposts": 7,
-        "replies": 5,
-        "quotes": 1
+        "likes": 899,
+        "reposts": 112,
+        "replies": 13,
+        "quotes": 13
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "deeeko/lokal": {
       "full": "deeeko/lokal",
@@ -110234,9 +110235,9 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 54,
-        "reposts": 40,
-        "replies": 27,
+        "likes": 58,
+        "reposts": 42,
+        "replies": 30,
         "quotes": 2
       },
       "demoHints": [
@@ -110249,7 +110250,7 @@
           "repository": "deeeko/lokal"
         }
       ],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "mvplab-ai/agentdream": {
       "full": "mvplab-ai/agentdream",
@@ -110266,14 +110267,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 47,
-        "reposts": 8,
-        "replies": 31,
+        "likes": 58,
+        "reposts": 9,
+        "replies": 40,
         "quotes": 1
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "ist-daslab/gsq-rco-eval": {
       "full": "IST-DASLab/GSQ-RCO-eval",
@@ -110290,14 +110291,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 27,
+        "likes": 35,
         "reposts": 1,
         "replies": 1,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "zkfol/zkfol": {
       "full": "zkFOL/zkfol",
@@ -110314,14 +110315,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 18,
-        "reposts": 8,
+        "likes": 22,
+        "reposts": 10,
         "replies": 0,
-        "quotes": 0
+        "quotes": 1
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "quotezero/qz-contracts": {
       "full": "QuoteZero/qz-contracts",
@@ -110345,7 +110346,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "tencent-hunyuan/hunyuan3d-2": {
       "full": "Tencent-Hunyuan/Hunyuan3D-2",
@@ -110362,12 +110363,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "ahujasid/mcp-for-blender": {
       "full": "ahujasid/mcp-for-blender",
@@ -110384,12 +110385,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "microsoft/trellis": {
       "full": "microsoft/TRELLIS",
@@ -110406,12 +110407,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "tencentarc/instantmesh": {
       "full": "TencentARC/InstantMesh",
@@ -110428,12 +110429,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "comfy-org/comfyui": {
       "full": "Comfy-Org/ComfyUI",
@@ -110450,12 +110451,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "mrdoob/three.js": {
       "full": "mrdoob/three.js",
@@ -110472,12 +110473,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "greensock/gsap": {
       "full": "greensock/GSAP",
@@ -110494,12 +110495,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "motion-canvas/motion-canvas": {
       "full": "motion-canvas/motion-canvas",
@@ -110516,12 +110517,12 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 25,
+        "likes": 29,
         "reposts": 4,
         "replies": 2,
         "quotes": 0
       },
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "gmechain/gme-chain": {
       "full": "GMEchain/GME-Chain",
@@ -110545,7 +110546,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "caeser-org/caeser": {
       "full": "caeser-org/caeser",
@@ -110569,7 +110570,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "storytold/craft-anything": {
       "full": "storytold/craft-anything",
@@ -110586,14 +110587,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 40,
+        "likes": 42,
         "reposts": 5,
         "replies": 5,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "morluto/rea": {
       "full": "morluto/rea",
@@ -110617,7 +110618,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "flop-labs/network": {
       "full": "flop-labs/network",
@@ -110641,7 +110642,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "kyc-rip/xmradar": {
       "full": "KYC-rip/xmradar",
@@ -110658,14 +110659,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "engagement": {
-        "likes": 44,
+        "likes": 46,
         "reposts": 2,
         "replies": 2,
         "quotes": 1
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-27T16:39:14.790Z"
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     },
     "908akash/antigravity-computer-use-plugin": {
       "full": "908akash/Antigravity-Computer-Use-Plugin",
@@ -111360,6 +111361,94 @@
         }
       ],
       "lastSeenAt": "2026-11-29T15:31:50.060Z"
+    },
+    "tomascupr/zitra-forecast": {
+      "full": "tomascupr/zitra-forecast",
+      "firstSeenAt": "2026-11-29T15:32:03.664Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2126273961688178763",
+          "postId": "2126273961688178763",
+          "postedAt": "2026-11-27T11:16:31.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
+      "engagement": {
+        "likes": 11,
+        "reposts": 1,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://huggingface.co/spaces/tomcupr/zitra-v3-demo",
+        "https://huggingface.co/tomcupr/Zitra-Titan-v3",
+        "https://huggingface.co/tomcupr/Zitra-Core-v3"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://huggingface.co/spaces/tomcupr/zitra-v3-demo",
+          "postUrl": "https://x.com/i/web/status/2126273961688178763",
+          "repository": "tomascupr/zitra-forecast"
+        },
+        {
+          "url": "https://huggingface.co/tomcupr/Zitra-Titan-v3",
+          "postUrl": "https://x.com/i/web/status/2126273961688178763",
+          "repository": "tomascupr/zitra-forecast"
+        },
+        {
+          "url": "https://huggingface.co/tomcupr/Zitra-Core-v3",
+          "postUrl": "https://x.com/i/web/status/2126273961688178763",
+          "repository": "tomascupr/zitra-forecast"
+        }
+      ],
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
+    },
+    "treeward-ai/treeward": {
+      "full": "treeward-ai/treeward",
+      "firstSeenAt": "2026-11-29T15:32:03.664Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2126100722504847522",
+          "postId": "2126100722504847522",
+          "postedAt": "2026-11-26T23:48:07.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
+      "engagement": {
+        "likes": 13,
+        "reposts": 2,
+        "replies": 5,
+        "quotes": 1
+      },
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
+    },
+    "treeward-ai/treeward-images": {
+      "full": "treeward-ai/treeward-images",
+      "firstSeenAt": "2026-11-29T15:32:03.664Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2126100722504847522",
+          "postId": "2126100722504847522",
+          "postedAt": "2026-11-26T23:48:07.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
+      "engagement": {
+        "likes": 13,
+        "reposts": 2,
+        "replies": 5,
+        "quotes": 1
+      },
+      "lastSeenAt": "2026-11-29T15:32:03.664Z"
     }
   },
   "lastRun": {
@@ -113710,19 +113799,6 @@
     "2103137272262726087",
     "2103127187490750893",
     "2103126606999138637",
-    "2126312946389377447",
-    "2126126622172430401",
-    "2126055803392045481",
-    "2126048831058174142",
-    "2126045767911489676",
-    "2126019891732058380",
-    "2126018725329650053",
-    "2126003937954464250",
-    "2125982984012771370",
-    "2125956498581037270",
-    "2125955600375054445",
-    "2125954088269713483",
-    "2125788812928589891",
     "2125762105383288856",
     "2125756469568233914",
     "2125638326564921737",
@@ -113792,7 +113868,22 @@
     "2104246613296521598",
     "2104245220301021280",
     "2104239648696385969",
-    "2104235431386824937"
+    "2104235431386824937",
+    "2126312946389377447",
+    "2126273961688178763",
+    "2126126622172430401",
+    "2126100722504847522",
+    "2126055803392045481",
+    "2126048831058174142",
+    "2126045767911489676",
+    "2126019891732058380",
+    "2126018725329650053",
+    "2126003937954464250",
+    "2125982984012771370",
+    "2125956498581037270",
+    "2125955600375054445",
+    "2125954088269713483",
+    "2125788812928589891"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
@@ -113821,9 +113912,9 @@
     },
     "0cdbecff36d6436d": {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
-      "posts": 479,
-      "uniquePosts": 111,
-      "newCandidates": 111,
+      "posts": 494,
+      "uniquePosts": 113,
+      "newCandidates": 114,
       "validationAttempts": 39,
       "accepted": 13
     },
