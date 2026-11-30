@@ -88,7 +88,7 @@
         "start": "2026-07-11T17:41:57.699Z",
         "end": "2026-10-02T17:41:57.699Z",
         "done": false,
-        "nextToken": "b26v89c19zqg8o3juzix1mn789fawo04rucvd7gplwm7x"
+        "nextToken": "b26v89c19zqg8o3juzix1mleg5hlueu1tjv8ha9q9nn25"
       },
       "recent": {
         "start": "2026-11-23T19:11:16.677Z",
@@ -51480,6 +51480,13 @@
           "url": "https://x.com/i/web/status/2103746964093649176",
           "postId": "2103746964093649176",
           "postedAt": "2026-09-26T07:22:16.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103022134268432836",
+          "postId": "2103022134268432836",
+          "postedAt": "2026-09-24T07:22:03.000Z"
         }
       ],
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
@@ -51495,11 +51502,11 @@
       "demoLinks": [
         {
           "url": "https://buttondown.com/alkasbuilds?tag=x",
-          "postUrl": "https://x.com/i/web/status/2103746964093649176",
+          "postUrl": "https://x.com/i/web/status/2103022134268432836",
           "repository": "alkas79/reliable-agent"
         }
       ],
-      "lastSeenAt": "2026-11-09T16:17:12.197Z",
+      "lastSeenAt": "2026-11-30T19:10:31.757Z",
       "demoEvidence": {
         "kind": "x_link",
         "repository": "alkas79/reliable-agent",
@@ -66482,6 +66489,13 @@
           "url": "https://x.com/i/web/status/2096255783415779684",
           "postId": "2096255783415779684",
           "postedAt": "2026-09-05T15:14:59.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103023910455525638",
+          "postId": "2103023910455525638",
+          "postedAt": "2026-09-24T07:29:07.000Z"
         }
       ],
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet (min_likes:10 OR min_reposts:3)",
@@ -66491,9 +66505,11 @@
         "replies": 46,
         "quotes": 5
       },
-      "lastSeenAt": "2026-10-20T11:35:31.666Z",
+      "lastSeenAt": "2026-11-30T19:10:31.757Z",
       "reason": "no_hosted_demo",
-      "nextAttemptAt": "2026-10-27T11:37:40.135Z"
+      "nextAttemptAt": "2026-10-27T11:37:40.135Z",
+      "demoHints": [],
+      "demoLinks": []
     },
     "devopness/devopness": {
       "full": "devopness/devopness",
@@ -111069,6 +111085,13 @@
           "url": "https://x.com/i/web/status/2103083609368273192",
           "postId": "2103083609368273192",
           "postedAt": "2026-09-24T11:26:20.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103057386135077125",
+          "postId": "2103057386135077125",
+          "postedAt": "2026-09-24T09:42:08.000Z"
         }
       ],
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
@@ -111080,7 +111103,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-28T15:30:11.106Z"
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
     },
     "prajwal-svm/folderskin": {
       "full": "prajwal-svm/folderskin",
@@ -111449,6 +111472,266 @@
         "quotes": 1
       },
       "lastSeenAt": "2026-11-29T15:32:03.664Z"
+    },
+    "dris1153/pixel": {
+      "full": "dris1153/pixel",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103080689478533155",
+          "postId": "2103080689478533155",
+          "postedAt": "2026-09-24T11:14:44.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://pixel-anims.drisdev.io/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://pixel-anims.drisdev.io/",
+          "postUrl": "https://x.com/i/web/status/2103080689478533155",
+          "repository": "dris1153/pixel"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "timioni001/arclis": {
+      "full": "Timioni001/arclis",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103080624705700025",
+          "postId": "2103080624705700025",
+          "postedAt": "2026-09-24T11:14:28.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 5,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://arclis.timioni1490.workers.dev/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://arclis.timioni1490.workers.dev/",
+          "postUrl": "https://x.com/i/web/status/2103080624705700025",
+          "repository": "Timioni001/arclis"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "dris1153/pixel-anims": {
+      "full": "dris1153/pixel-anims",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103077808432197656",
+          "postId": "2103077808432197656",
+          "postedAt": "2026-09-24T11:03:17.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://pixel-anims.drisdev.io/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://pixel-anims.drisdev.io/",
+          "postUrl": "https://x.com/i/web/status/2103077808432197656",
+          "repository": "dris1153/pixel-anims"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "rsi-gear/gear": {
+      "full": "rsi-gear/gear",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103069302568133057",
+          "postId": "2103069302568133057",
+          "postedAt": "2026-09-24T10:29:29.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "nirmaljosephukken/hh_goa_task_4": {
+      "full": "nirmaljosephukken/HH_GOA_Task_4",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103060990720151868",
+          "postId": "2103060990720151868",
+          "postedAt": "2026-09-24T09:56:27.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://dev.to/nekku/the-agent-that-knows-when-to-stop-agentic-fraud-investigation-on-tigergraph-5d18"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://dev.to/nekku/the-agent-that-knows-when-to-stop-agentic-fraud-investigation-on-tigergraph-5d18",
+          "postUrl": "https://x.com/i/web/status/2103060990720151868",
+          "repository": "nirmaljosephukken/HH_GOA_Task_4"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "sujal019/autonomous-text-to-sql-agent": {
+      "full": "SUJAL019/autonomous-text-to-sql-agent",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103055320889385321",
+          "postId": "2103055320889385321",
+          "postedAt": "2026-09-24T09:33:56.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fsi%3D4GCRv-yReGu0TUwg%26v%3DiAXxPqFnlIQ%26feature%3Dyoutu.be&q=EgTHEJ20GPma3dYGIjCMaYHl-jb_bkzmm1J8QdomQqGCiAujftRbqrw3syPgEBYLvhOU-9IGYF01dS-AAEQyAnJSWgFDYMOOqPDbp-n3ygE"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fsi%3D4GCRv-yReGu0TUwg%26v%3DiAXxPqFnlIQ%26feature%3Dyoutu.be&q=EgTHEJ20GPma3dYGIjCMaYHl-jb_bkzmm1J8QdomQqGCiAujftRbqrw3syPgEBYLvhOU-9IGYF01dS-AAEQyAnJSWgFDYMOOqPDbp-n3ygE",
+          "postUrl": "https://x.com/i/web/status/2103055320889385321",
+          "repository": "SUJAL019/autonomous-text-to-sql-agent"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "sitara2007/civicai": {
+      "full": "sitara2007/CivicAI",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103027903877538151",
+          "postId": "2103027903877538151",
+          "postedAt": "2026-09-24T07:44:59.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "sitara2007/civicos": {
+      "full": "sitara2007/CivicOs",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103027903877538151",
+          "postId": "2103027903877538151",
+          "postedAt": "2026-09-24T07:44:59.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
+    },
+    "waxmell114514/jev-compaction": {
+      "full": "Waxmell114514/jev-compaction",
+      "firstSeenAt": "2026-11-30T19:10:31.757Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2103027740073169370",
+          "postId": "2103027740073169370",
+          "postedAt": "2026-09-24T07:44:20.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://waxmell114514.github.io/jev-compaction/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://waxmell114514.github.io/jev-compaction/",
+          "postUrl": "https://x.com/i/web/status/2103027740073169370",
+          "repository": "Waxmell114514/jev-compaction"
+        }
+      ],
+      "lastSeenAt": "2026-11-30T19:10:31.757Z"
     }
   },
   "lastRun": {
@@ -113894,7 +114177,18 @@
     "2125615809301209415",
     "2125613819980570762",
     "2125613199974424814",
-    "2125611973140431320"
+    "2125611973140431320",
+    "2103080689478533155",
+    "2103080624705700025",
+    "2103077808432197656",
+    "2103069302568133057",
+    "2103060990720151868",
+    "2103057386135077125",
+    "2103055320889385321",
+    "2103027903877538151",
+    "2103027740073169370",
+    "2103023910455525638",
+    "2103022134268432836"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
@@ -113931,9 +114225,9 @@
     },
     "a0153cbebcc5cf46": {
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
-      "posts": 1366,
-      "uniquePosts": 676,
-      "newCandidates": 577,
+      "posts": 1377,
+      "uniquePosts": 687,
+      "newCandidates": 586,
       "validationAttempts": 302,
       "accepted": 149
     }
