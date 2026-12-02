@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reservedUsd": 38.27,
-  "requests": 225,
+  "reservedUsd": 38.44,
+  "requests": 226,
   "queryTurn": 75,
   "queries": {
     "7c3cb66ff5244ce6": {
@@ -111757,8 +111757,8 @@
       }
     ]
   },
-  "lastFreeBalanceUsd": 4.07,
-  "lastTotalBalanceUsd": 4.07,
+  "lastFreeBalanceUsd": 3.98,
+  "lastTotalBalanceUsd": 3.98,
   "coverageGaps": [
     {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
