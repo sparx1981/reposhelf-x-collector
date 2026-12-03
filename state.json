@@ -42,7 +42,8 @@
       },
       "recent": {
         "start": "2026-11-26T07:17:32.732Z",
-        "end": "2026-12-03T07:16:02.732Z"
+        "end": "2026-12-03T07:16:02.732Z",
+        "nextToken": "b26v89c19zqg8o3juzoypd3otgsclxiof0hia9cts00vx"
       }
     },
     "2c0438e5283099cf": {
@@ -34662,6 +34663,13 @@
           "url": "https://x.com/i/web/status/2105659208406311047",
           "postId": "2105659208406311047",
           "postedAt": "2026-10-01T14:00:51.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128370258381586763",
+          "postId": "2128370258381586763",
+          "postedAt": "2026-12-03T06:06:27.000Z"
         }
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
@@ -34673,7 +34681,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-10-10T21:00:18.988Z",
+      "lastSeenAt": "2026-12-03T07:16:39.795Z",
       "reason": "no_hosted_demo",
       "nextAttemptAt": "2026-10-17T21:01:48.648Z"
     },
@@ -112608,6 +112616,435 @@
       "demoHints": [],
       "demoLinks": [],
       "lastSeenAt": "2026-12-02T02:25:48.032Z"
+    },
+    "srpadmanabhuni/agentest": {
+      "full": "srpadmanabhuni/agentest",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128385369683132918",
+          "postId": "2128385369683132918",
+          "postedAt": "2026-12-03T07:06:30.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "mrrrrrrrrp/quill-inkling": {
+      "full": "mrrrrrrrrp/quill-inkling",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128382456420282757",
+          "postId": "2128382456420282757",
+          "postedAt": "2026-12-03T06:54:55.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "sambagetai/agent-register": {
+      "full": "SamBagetAI/agent-register",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128371811582976106",
+          "postId": "2128371811582976106",
+          "postedAt": "2026-12-03T06:12:37.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "sambagetai/harness-guard": {
+      "full": "SamBagetAI/harness-guard",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128368262324892062",
+          "postId": "2128368262324892062",
+          "postedAt": "2026-12-03T05:58:31.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "yuhuabillchen/justfit-llm": {
+      "full": "YuhuaBillChen/justfit-llm",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128364212225515739",
+          "postId": "2128364212225515739",
+          "postedAt": "2026-12-03T05:42:25.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "laravel-wasi/laravel-wasi": {
+      "full": "laravel-wasi/laravel-wasi",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128363687601922318",
+          "postId": "2128363687601922318",
+          "postedAt": "2026-12-03T05:40:20.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128362573024350536",
+          "postId": "2128362573024350536",
+          "postedAt": "2026-12-03T05:35:55.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 2
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "crmne/zapfastyou": {
+      "full": "crmne/zapfastyou",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128357144181539205",
+          "postId": "2128357144181539205",
+          "postedAt": "2026-12-03T05:14:20.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 1
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "xerxes-blip/standby": {
+      "full": "xerxes-blip/standby",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128350234803650967",
+          "postId": "2128350234803650967",
+          "postedAt": "2026-12-03T04:46:53.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 13,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://standby-titan.vercel.app/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://standby-titan.vercel.app/",
+          "postUrl": "https://x.com/i/web/status/2128350234803650967",
+          "repository": "xerxes-blip/standby"
+        }
+      ],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "antonmedv/fx": {
+      "full": "antonmedv/fx",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128348970439360890",
+          "postId": "2128348970439360890",
+          "postedAt": "2026-12-03T04:41:52.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "objectstack-ai/objectstack": {
+      "full": "objectstack-ai/objectstack",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128347874224435711",
+          "postId": "2128347874224435711",
+          "postedAt": "2026-12-03T04:37:30.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://www.objectos.ai/",
+        "https://objectos.ai/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://www.objectos.ai/",
+          "postUrl": "https://x.com/i/web/status/2128347874224435711",
+          "repository": "objectstack-ai/objectstack"
+        },
+        {
+          "url": "https://objectos.ai/",
+          "postUrl": "https://x.com/i/web/status/2128347874224435711",
+          "repository": "objectstack-ai/objectstack"
+        }
+      ],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "aaryan1524/visualize": {
+      "full": "Aaryan1524/Visualize",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128340897297527000",
+          "postId": "2128340897297527000",
+          "postedAt": "2026-12-03T04:09:47.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "rpd123-byte/realtime-tours": {
+      "full": "RPD123-byte/realtime-tours",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128335923137982975",
+          "postId": "2128335923137982975",
+          "postedAt": "2026-12-03T03:50:01.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 3,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "new1direction/recodeing": {
+      "full": "New1Direction/Recodeing",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128334984427761814",
+          "postId": "2128334984427761814",
+          "postedAt": "2026-12-03T03:46:17.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 16,
+        "reposts": 1,
+        "replies": 4,
+        "quotes": 1
+      },
+      "demoHints": [
+        "https://repo.ing/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://repo.ing/",
+          "postUrl": "https://x.com/i/web/status/2128334984427761814",
+          "repository": "New1Direction/Recodeing"
+        }
+      ],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "safe-c-project/safe-c": {
+      "full": "safe-c-project/safe-c",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128330368826867926",
+          "postId": "2128330368826867926",
+          "postedAt": "2026-12-03T03:27:57.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 19,
+        "reposts": 1,
+        "replies": 2,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "ikhanhmai/aevk-ai-explanation-video-kit": {
+      "full": "ikhanhmai/aevk-ai-explanation-video-kit",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128330204812877826",
+          "postId": "2128330204812877826",
+          "postedAt": "2026-12-03T03:27:17.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+    },
+    "xavier-moorkattil/opentape-spec": {
+      "full": "XAVIER-MOORKATTIL/opentape-spec",
+      "firstSeenAt": "2026-12-03T07:16:39.795Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128327417387450495",
+          "postId": "2128327417387450495",
+          "postedAt": "2026-12-03T03:16:13.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://opentape-registry.onrender.com/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://opentape-registry.onrender.com/",
+          "postUrl": "https://x.com/i/web/status/2128327417387450495",
+          "repository": "XAVIER-MOORKATTIL/opentape-spec"
+        }
+      ],
+      "lastSeenAt": "2026-12-03T07:16:39.795Z"
     }
   },
   "lastRun": {
@@ -115096,14 +115533,32 @@
     "2125982984012771370",
     "2125956498581037270",
     "2125955600375054445",
-    "2125954088269713483"
+    "2125954088269713483",
+    "2128385369683132918",
+    "2128382456420282757",
+    "2128371811582976106",
+    "2128370258381586763",
+    "2128368262324892062",
+    "2128364212225515739",
+    "2128363687601922318",
+    "2128362573024350536",
+    "2128357144181539205",
+    "2128350234803650967",
+    "2128348970439360890",
+    "2128347874224435711",
+    "2128340897297527000",
+    "2128335923137982975",
+    "2128334984427761814",
+    "2128330368826867926",
+    "2128330204812877826",
+    "2128327417387450495"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
-      "posts": 955,
-      "uniquePosts": 569,
-      "newCandidates": 399,
+      "posts": 973,
+      "uniquePosts": 587,
+      "newCandidates": 415,
       "validationAttempts": 223,
       "accepted": 75
     },
