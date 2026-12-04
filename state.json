@@ -92,7 +92,8 @@
       },
       "recent": {
         "start": "2026-11-27T14:50:40.284Z",
-        "end": "2026-12-04T14:49:10.284Z"
+        "end": "2026-12-04T14:49:10.284Z",
+        "nextToken": "b26v89c19zqg8o3juzoypnrb9j37v8mxsd69tod9tofp9"
       }
     }
   },
@@ -102615,6 +102616,13 @@
           "url": "https://x.com/i/web/status/2121593019233140955",
           "postId": "2121593019233140955",
           "postedAt": "2026-11-14T13:16:07.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128856490467373251",
+          "postId": "2128856490467373251",
+          "postedAt": "2026-12-04T14:18:34.000Z"
         }
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
@@ -102626,7 +102634,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-11-20T15:26:16.685Z"
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
     },
     "arizas/ariz-portfolio": {
       "full": "arizas/Ariz-Portfolio",
@@ -108991,6 +108999,13 @@
           "url": "https://x.com/i/web/status/2125638326564921737",
           "postId": "2125638326564921737",
           "postedAt": "2026-11-25T17:10:44.000Z"
+        },
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128826696476602580",
+          "postId": "2128826696476602580",
+          "postedAt": "2026-12-04T12:20:10.000Z"
         }
       ],
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
@@ -109010,7 +109025,7 @@
           "repository": "julianosig/easi.run"
         }
       ],
-      "lastSeenAt": "2026-12-02T02:25:24.372Z"
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
     },
     "tasmeerjamali/tasmeer-multi": {
       "full": "TasmeerJamali/tasmeer-multi",
@@ -113514,6 +113529,504 @@
       "demoHints": [],
       "demoLinks": [],
       "lastSeenAt": "2026-12-03T07:16:50.077Z"
+    },
+    "elsacho/epicl": {
+      "full": "ElSacho/EpICL",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128861307487043733",
+          "postId": "2128861307487043733",
+          "postedAt": "2026-12-04T14:37:42.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://arxiv.org/abs/2612.04473",
+        "https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://arxiv.org/abs/2612.04473",
+          "postUrl": "https://x.com/i/web/status/2128861307487043733",
+          "repository": "ElSacho/EpICL"
+        },
+        {
+          "url": "https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad",
+          "postUrl": "https://x.com/i/web/status/2128861307487043733",
+          "repository": "ElSacho/EpICL"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "nvlabs/dvsm": {
+      "full": "NVlabs/DVSM",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128860392608956460",
+          "postId": "2128860392608956460",
+          "postedAt": "2026-12-04T14:34:04.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://test-time-baking.github.io/",
+        "https://arxiv.org/abs/2611.17331",
+        "https://huggingface.co/spaces/nvidia/DVSM"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://test-time-baking.github.io/",
+          "postUrl": "https://x.com/i/web/status/2128860392608956460",
+          "repository": "NVlabs/DVSM"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.17331",
+          "postUrl": "https://x.com/i/web/status/2128860392608956460",
+          "repository": "NVlabs/DVSM"
+        },
+        {
+          "url": "https://huggingface.co/spaces/nvidia/DVSM",
+          "postUrl": "https://x.com/i/web/status/2128860392608956460",
+          "repository": "NVlabs/DVSM"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "hku-sail/ocula": {
+      "full": "hku-sail/Ocula",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128860248870187395",
+          "postId": "2128860248870187395",
+          "postedAt": "2026-12-04T14:33:30.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://ocula-asp.github.io/",
+        "https://arxiv.org/abs/2612.02359"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://ocula-asp.github.io/",
+          "postUrl": "https://x.com/i/web/status/2128860248870187395",
+          "repository": "hku-sail/Ocula"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.02359",
+          "postUrl": "https://x.com/i/web/status/2128860248870187395",
+          "repository": "hku-sail/Ocula"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "anisirji/pocket-dev": {
+      "full": "anisirji/pocket-dev",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128859372533195171",
+          "postId": "2128859372533195171",
+          "postedAt": "2026-12-04T14:30:01.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "brixtonpham/wardbox": {
+      "full": "brixtonpham/wardbox",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128858203043807265",
+          "postId": "2128858203043807265",
+          "postedAt": "2026-12-04T14:25:22.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "xmsu7m-art/sheep-ledger": {
+      "full": "xmsu7m-art/sheep-ledger",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128855111728529805",
+          "postId": "2128855111728529805",
+          "postedAt": "2026-12-04T14:13:05.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://xmsu7m-art.github.io/sheep-ledger/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://xmsu7m-art.github.io/sheep-ledger/",
+          "postUrl": "https://x.com/i/web/status/2128855111728529805",
+          "repository": "xmsu7m-art/sheep-ledger"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "solwhalelabs/autocall": {
+      "full": "solwhalelabs/autocall",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128854459816304690",
+          "postId": "2128854459816304690",
+          "postedAt": "2026-12-04T14:10:30.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://solwhalelabs.com/autocall/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://solwhalelabs.com/autocall/",
+          "postUrl": "https://x.com/i/web/status/2128854459816304690",
+          "repository": "solwhalelabs/autocall"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "fennec-support/kosh": {
+      "full": "fennec-support/kosh",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128854111563223077",
+          "postId": "2128854111563223077",
+          "postedAt": "2026-12-04T14:09:07.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "hy3yh/zero-day-cemetery": {
+      "full": "HY3YH/zero-day-cemetery",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128851667093512401",
+          "postId": "2128851667093512401",
+          "postedAt": "2026-12-04T13:59:24.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://hy3yh.github.io/zero-day-cemetery/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://hy3yh.github.io/zero-day-cemetery/",
+          "postUrl": "https://x.com/i/web/status/2128851667093512401",
+          "repository": "HY3YH/zero-day-cemetery"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "scarletkc/colab-playground": {
+      "full": "scarletkc/colab-playground",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128851025264009604",
+          "postId": "2128851025264009604",
+          "postedAt": "2026-12-04T13:56:51.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "levithefirst/herald": {
+      "full": "levithefirst/herald",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128848526448669182",
+          "postId": "2128848526448669182",
+          "postedAt": "2026-12-04T13:46:55.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "cachly-dev/cachly-mcp": {
+      "full": "cachly-dev/cachly-mcp",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128835624023269746",
+          "postId": "2128835624023269746",
+          "postedAt": "2026-12-04T12:55:39.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://cachly.dev/roentgen",
+        "https://cachly.dev/",
+        "https://community.obsidian.md/plugins/cachly"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://cachly.dev/roentgen",
+          "postUrl": "https://x.com/i/web/status/2128835624023269746",
+          "repository": "cachly-dev/cachly-mcp"
+        },
+        {
+          "url": "https://cachly.dev/",
+          "postUrl": "https://x.com/i/web/status/2128835624023269746",
+          "repository": "cachly-dev/cachly-mcp"
+        },
+        {
+          "url": "https://community.obsidian.md/plugins/cachly",
+          "postUrl": "https://x.com/i/web/status/2128835624023269746",
+          "repository": "cachly-dev/cachly-mcp"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "ajkadri/kagami-pq": {
+      "full": "AjKadri/kagami-pq",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128827182172479597",
+          "postId": "2128827182172479597",
+          "postedAt": "2026-12-04T12:22:06.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://kagami.ajkadri.dev/",
+        "https://kagami.ajkadri.dev/seal"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://kagami.ajkadri.dev/",
+          "postUrl": "https://x.com/i/web/status/2128827182172479597",
+          "repository": "AjKadri/kagami-pq"
+        },
+        {
+          "url": "https://kagami.ajkadri.dev/seal",
+          "postUrl": "https://x.com/i/web/status/2128827182172479597",
+          "repository": "AjKadri/kagami-pq"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "sammy949/reliefvault": {
+      "full": "Sammy949/reliefvault",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128826707675431332",
+          "postId": "2128826707675431332",
+          "postedAt": "2026-12-04T12:20:13.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://reliefvault.vercel.app/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://reliefvault.vercel.app/",
+          "postUrl": "https://x.com/i/web/status/2128826707675431332",
+          "repository": "Sammy949/reliefvault"
+        }
+      ],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "adekolaprincess/personal-chef-agent": {
+      "full": "AdekolaPrincess/personal-chef-agent",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128825487069716863",
+          "postId": "2128825487069716863",
+          "postedAt": "2026-12-04T12:15:22.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
+    },
+    "danemarguglio/sprite32": {
+      "full": "danemarguglio/sprite32",
+      "firstSeenAt": "2026-12-04T14:49:49.435Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2128820832956813737",
+          "postId": "2128820832956813737",
+          "postedAt": "2026-12-04T11:56:52.000Z"
+        }
+      ],
+      "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-04T14:49:49.435Z"
     }
   },
   "lastRun": {
@@ -116036,7 +116549,25 @@
     "2104205083500249544",
     "2104202710673469802",
     "2104202012820959321",
-    "2104196918557782208"
+    "2104196918557782208",
+    "2128861307487043733",
+    "2128860392608956460",
+    "2128860248870187395",
+    "2128859372533195171",
+    "2128858203043807265",
+    "2128856490467373251",
+    "2128855111728529805",
+    "2128854459816304690",
+    "2128854111563223077",
+    "2128851667093512401",
+    "2128851025264009604",
+    "2128848526448669182",
+    "2128835624023269746",
+    "2128827182172479597",
+    "2128826707675431332",
+    "2128826696476602580",
+    "2128825487069716863",
+    "2128820832956813737"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
@@ -116073,9 +116604,9 @@
     },
     "a0153cbebcc5cf46": {
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
-      "posts": 1411,
-      "uniquePosts": 703,
-      "newCandidates": 621,
+      "posts": 1429,
+      "uniquePosts": 721,
+      "newCandidates": 637,
       "validationAttempts": 302,
       "accepted": 149
     }
