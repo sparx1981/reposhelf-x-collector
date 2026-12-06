@@ -42,7 +42,8 @@
       },
       "recent": {
         "start": "2026-11-29T15:39:27.348Z",
-        "end": "2026-12-03T07:16:02.732Z"
+        "end": "2026-12-03T07:16:02.732Z",
+        "nextToken": "b26v89c19zqg8o3juzoypd3otgsclxiof0hia9cts00vx"
       }
     },
     "2c0438e5283099cf": {
@@ -34685,7 +34686,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z",
+      "lastSeenAt": "2026-12-06T15:38:34.993Z",
       "reason": "no_hosted_demo",
       "nextAttemptAt": "2026-10-17T21:01:48.648Z"
     },
@@ -112701,7 +112702,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "mrrrrrrrrp/quill-inkling": {
       "full": "mrrrrrrrrp/quill-inkling",
@@ -112725,7 +112726,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "sambagetai/agent-register": {
       "full": "SamBagetAI/agent-register",
@@ -112742,14 +112743,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 0,
+        "likes": 2,
         "reposts": 0,
         "replies": 0,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "sambagetai/harness-guard": {
       "full": "SamBagetAI/harness-guard",
@@ -112773,7 +112774,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "yuhuabillchen/justfit-llm": {
       "full": "YuhuaBillChen/justfit-llm",
@@ -112797,7 +112798,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "laravel-wasi/laravel-wasi": {
       "full": "laravel-wasi/laravel-wasi",
@@ -112828,7 +112829,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "crmne/zapfastyou": {
       "full": "crmne/zapfastyou",
@@ -112852,7 +112853,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "xerxes-blip/standby": {
       "full": "xerxes-blip/standby",
@@ -112869,7 +112870,7 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 13,
+        "likes": 15,
         "reposts": 0,
         "replies": 0,
         "quotes": 0
@@ -112884,7 +112885,7 @@
           "repository": "xerxes-blip/standby"
         }
       ],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "antonmedv/fx": {
       "full": "antonmedv/fx",
@@ -112908,7 +112909,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "objectstack-ai/objectstack": {
       "full": "objectstack-ai/objectstack",
@@ -112927,7 +112928,7 @@
       "engagement": {
         "likes": 0,
         "reposts": 0,
-        "replies": 0,
+        "replies": 1,
         "quotes": 0
       },
       "demoHints": [
@@ -112946,7 +112947,7 @@
           "repository": "objectstack-ai/objectstack"
         }
       ],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "aaryan1524/visualize": {
       "full": "Aaryan1524/Visualize",
@@ -112970,7 +112971,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "rpd123-byte/realtime-tours": {
       "full": "RPD123-byte/realtime-tours",
@@ -112987,14 +112988,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 3,
+        "likes": 7,
         "reposts": 1,
-        "replies": 1,
+        "replies": 2,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "new1direction/recodeing": {
       "full": "New1Direction/Recodeing",
@@ -113011,10 +113012,10 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 16,
-        "reposts": 1,
-        "replies": 4,
-        "quotes": 1
+        "likes": 28,
+        "reposts": 4,
+        "replies": 7,
+        "quotes": 4
       },
       "demoHints": [
         "https://repo.ing/"
@@ -113026,7 +113027,7 @@
           "repository": "New1Direction/Recodeing"
         }
       ],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "safe-c-project/safe-c": {
       "full": "safe-c-project/safe-c",
@@ -113043,14 +113044,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 19,
+        "likes": 57,
         "reposts": 1,
-        "replies": 2,
-        "quotes": 0
+        "replies": 9,
+        "quotes": 1
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "ikhanhmai/aevk-ai-explanation-video-kit": {
       "full": "ikhanhmai/aevk-ai-explanation-video-kit",
@@ -113074,7 +113075,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "xavier-moorkattil/opentape-spec": {
       "full": "XAVIER-MOORKATTIL/opentape-spec",
@@ -113106,7 +113107,7 @@
           "repository": "XAVIER-MOORKATTIL/opentape-spec"
         }
       ],
-      "lastSeenAt": "2026-12-03T07:16:39.795Z"
+      "lastSeenAt": "2026-12-06T15:38:34.993Z"
     },
     "e7lektronxf/bpp": {
       "full": "E7lektronXF/bpp",
@@ -117138,24 +117139,6 @@
     "2125956498581037270",
     "2125955600375054445",
     "2125954088269713483",
-    "2128385369683132918",
-    "2128382456420282757",
-    "2128371811582976106",
-    "2128370258381586763",
-    "2128368262324892062",
-    "2128364212225515739",
-    "2128363687601922318",
-    "2128362573024350536",
-    "2128357144181539205",
-    "2128350234803650967",
-    "2128348970439360890",
-    "2128347874224435711",
-    "2128340897297527000",
-    "2128335923137982975",
-    "2128334984427761814",
-    "2128330368826867926",
-    "2128330204812877826",
-    "2128327417387450495",
     "2104233919210041538",
     "2104233075677036620",
     "2104230915564326924",
@@ -117221,12 +117204,30 @@
     "2102796348156518543",
     "2102790199734313005",
     "2102787218016460878",
-    "2102786378282987591"
+    "2102786378282987591",
+    "2128385369683132918",
+    "2128382456420282757",
+    "2128371811582976106",
+    "2128370258381586763",
+    "2128368262324892062",
+    "2128364212225515739",
+    "2128363687601922318",
+    "2128362573024350536",
+    "2128357144181539205",
+    "2128350234803650967",
+    "2128348970439360890",
+    "2128347874224435711",
+    "2128340897297527000",
+    "2128335923137982975",
+    "2128334984427761814",
+    "2128330368826867926",
+    "2128330204812877826",
+    "2128327417387450495"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
-      "posts": 990,
+      "posts": 1008,
       "uniquePosts": 604,
       "newCandidates": 432,
       "validationAttempts": 223,
