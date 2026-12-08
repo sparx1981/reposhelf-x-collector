@@ -1,32 +1,26 @@
 {
   "schema": 1,
   "runId": "48129417629",
-  "checkedAt": "2026-12-08T18:23:04.707Z",
+  "checkedAt": "2026-12-08T18:23:11.037Z",
   "collection": {
-    "at": "2026-12-06T15:39:07.679Z",
-    "postsRead": 49,
-    "newCandidates": 24,
-    "candidateCount": 1891,
+    "at": "2026-12-08T18:23:10.970Z",
+    "postsRead": 32,
+    "newCandidates": 10,
+    "candidateCount": 1901,
     "stopped": null,
     "postLimit": 50,
     "queries": [
       {
-        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
         "endpoint": "recent",
         "postsRead": 18,
         "newCandidates": 0
       },
       {
-        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
         "endpoint": "all",
-        "postsRead": 16,
-        "newCandidates": 9
-      },
-      {
-        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
-        "endpoint": "recent",
-        "postsRead": 15,
-        "newCandidates": 15
+        "postsRead": 14,
+        "newCandidates": 10
       }
     ]
   },
