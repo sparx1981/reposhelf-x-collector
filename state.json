@@ -2,7 +2,7 @@
   "schema": 1,
   "reservedUsd": 41.14,
   "requests": 242,
-  "queryTurn": 81,
+  "queryTurn": 82,
   "queries": {
     "7c3cb66ff5244ce6": {
       "query": "url:github.com (demo OR playground OR \"live preview\" OR \"try it\") -is:retweet",
@@ -116313,12 +116313,12 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-08T18:23:10.970Z",
-    "postsRead": 32,
-    "reservedUsd": 0.35,
+    "at": "2026-12-09T20:56:26.702Z",
+    "postsRead": 48,
+    "reservedUsd": 0.5,
     "stopped": null,
-    "candidateCount": 1901,
-    "newCandidates": 10,
+    "candidateCount": 1928,
+    "newCandidates": 27,
     "postLimit": 50,
     "queries": [
       {
@@ -116330,8 +116330,14 @@
       {
         "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
         "endpoint": "all",
-        "postsRead": 14,
-        "newCandidates": 10
+        "postsRead": 15,
+        "newCandidates": 11
+      },
+      {
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
+        "endpoint": "recent",
+        "postsRead": 15,
+        "newCandidates": 16
       }
     ]
   },
