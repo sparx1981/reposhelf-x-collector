@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reservedUsd": 41.14,
-  "requests": 242,
+  "reservedUsd": 41.32,
+  "requests": 243,
   "queryTurn": 82,
   "queries": {
     "7c3cb66ff5244ce6": {
@@ -41,9 +41,8 @@
         "nextToken": "b26v89c19zqg8o3juzixgubrz80zivgh6v7w007kvydtp"
       },
       "recent": {
-        "start": "2026-11-29T15:39:27.348Z",
-        "end": "2026-12-03T07:16:02.732Z",
-        "nextToken": "b26v89c19zqg8o3juzoypd3otgsclxiof0hia9cts00vx"
+        "start": "2026-12-03T22:41:02.367Z",
+        "end": "2026-12-10T22:39:32.367Z"
       }
     },
     "2c0438e5283099cf": {
@@ -116341,8 +116340,8 @@
       }
     ]
   },
-  "lastFreeBalanceUsd": 2.75,
-  "lastTotalBalanceUsd": 2.75,
+  "lastFreeBalanceUsd": 2.67,
+  "lastTotalBalanceUsd": 2.67,
   "coverageGaps": [
     {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
@@ -116933,6 +116932,11 @@
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet (min_likes:10 OR min_reposts:3)",
       "start": "2026-11-29T15:39:54.420Z",
       "end": "2026-12-02T20:57:13.221Z"
+    },
+    {
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "start": "2026-11-29T15:39:27.348Z",
+      "end": "2026-12-03T22:41:02.367Z"
     }
   ],
   "postIds": [
