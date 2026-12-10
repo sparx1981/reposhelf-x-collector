@@ -42,7 +42,8 @@
       },
       "recent": {
         "start": "2026-12-03T22:41:02.367Z",
-        "end": "2026-12-10T22:39:32.367Z"
+        "end": "2026-12-10T22:39:32.367Z",
+        "nextToken": "b26v89c19zqg8o3juzrvj1ljg9fktg2s0fp105s0fawl9"
       }
     },
     "2c0438e5283099cf": {
@@ -116309,6 +116310,498 @@
       "demoHints": [],
       "demoLinks": [],
       "lastSeenAt": "2026-12-09T20:56:20.426Z"
+    },
+    "noahvandal/imagetosound": {
+      "full": "noahvandal/ImageToSound",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131152698418348400",
+          "postId": "2131152698418348400",
+          "postedAt": "2026-12-10T22:22:52.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "thestageai/applesdk": {
+      "full": "TheStageAI/AppleSDK",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131151260430840266",
+          "postId": "2131151260430840266",
+          "postedAt": "2026-12-10T22:17:10.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://testflight.apple.com/join/wygq1BJd"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://testflight.apple.com/join/wygq1BJd",
+          "postUrl": "https://x.com/i/web/status/2131151260430840266",
+          "repository": "TheStageAI/AppleSDK"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "sadlil/gravitybot": {
+      "full": "sadlil/gravitybot",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131149680318824792",
+          "postId": "2131149680318824792",
+          "postedAt": "2026-12-10T22:10:53.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "aknozcn/open-ios": {
+      "full": "aknozcn/open-ios",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131148066262520169",
+          "postId": "2131148066262520169",
+          "postedAt": "2026-12-10T22:04:28.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "albertgit360/stratmint": {
+      "full": "AlbertGit360/stratmint",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131147852974100589",
+          "postId": "2131147852974100589",
+          "postedAt": "2026-12-10T22:03:37.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://stratmint-sol.vercel.app/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://stratmint-sol.vercel.app/",
+          "postUrl": "https://x.com/i/web/status/2131147852974100589",
+          "repository": "AlbertGit360/stratmint"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "pyurah/right-order": {
+      "full": "Pyurah/right-order",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131146088287543377",
+          "postId": "2131146088287543377",
+          "postedAt": "2026-12-10T21:56:36.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 4,
+        "reposts": 3,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://discord.com/invite/pRCx97ausk",
+        "https://discord.gg/pRCx97ausk"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://discord.com/invite/pRCx97ausk",
+          "postUrl": "https://x.com/i/web/status/2131146088287543377",
+          "repository": "Pyurah/right-order"
+        },
+        {
+          "url": "https://discord.gg/pRCx97ausk",
+          "postUrl": "https://x.com/i/web/status/2131146088287543377",
+          "repository": "Pyurah/right-order"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "lofp34/dictee-libre": {
+      "full": "Lofp34/dictee-libre",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131144961072500886",
+          "postId": "2131144961072500886",
+          "postedAt": "2026-12-10T21:52:08.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "genixpro/personascore": {
+      "full": "genixpro/personascore",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131142491323904051",
+          "postId": "2131142491323904051",
+          "postedAt": "2026-12-10T21:42:19.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://personascore.app/setup.md",
+        "https://personascore.app/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://personascore.app/setup.md",
+          "postUrl": "https://x.com/i/web/status/2131142491323904051",
+          "repository": "genixpro/personascore"
+        },
+        {
+          "url": "https://personascore.app/",
+          "postUrl": "https://x.com/i/web/status/2131142491323904051",
+          "repository": "genixpro/personascore"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "onehouseinc/spurdb": {
+      "full": "onehouseinc/spurDB",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131139705655992617",
+          "postId": "2131139705655992617",
+          "postedAt": "2026-12-10T21:31:15.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "greenenergy1/playr-tauri": {
+      "full": "GreenEnergy1/playr-tauri",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131134802950799550",
+          "postId": "2131134802950799550",
+          "postedAt": "2026-12-10T21:11:46.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "alike001/renew": {
+      "full": "Alike001/renew",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131132501179474162",
+          "postId": "2131132501179474162",
+          "postedAt": "2026-12-10T21:02:37.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://renew.iamalikex.tech/try"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://renew.iamalikex.tech/try",
+          "postUrl": "https://x.com/i/web/status/2131132501179474162",
+          "repository": "Alike001/renew"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "rusty159753/agent-context": {
+      "full": "rusty159753/agent-context",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131131227772186740",
+          "postId": "2131131227772186740",
+          "postedAt": "2026-12-10T20:57:33.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "kayne-lee/offbeat": {
+      "full": "kayne-lee/offbeat",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131130572198363255",
+          "postId": "2131130572198363255",
+          "postedAt": "2026-12-10T20:54:57.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "solizardking/solana-os-pq": {
+      "full": "Solizardking/solana-os-pq",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131125816343839001",
+          "postId": "2131125816343839001",
+          "postedAt": "2026-12-10T20:36:03.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "magnitudedev/magnitude": {
+      "full": "magnitudedev/magnitude",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131123830466789516",
+          "postId": "2131123830466789516",
+          "postedAt": "2026-12-10T20:28:10.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "amywork777/lipflow": {
+      "full": "amywork777/lipflow",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131121696795173151",
+          "postId": "2131121696795173151",
+          "postedAt": "2026-12-10T20:19:41.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "uset82/strudelai": {
+      "full": "uset82/StrudelAI",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131121678725902378",
+          "postId": "2131121678725902378",
+          "postedAt": "2026-12-10T20:19:37.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [
+        "https://strudelai.party/"
+      ],
+      "demoLinks": [
+        {
+          "url": "https://strudelai.party/",
+          "postUrl": "https://x.com/i/web/status/2131121678725902378",
+          "repository": "uset82/StrudelAI"
+        }
+      ],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+    },
+    "silk-compute/silkcompute-cli": {
+      "full": "Silk-Compute/silkcompute-cli",
+      "firstSeenAt": "2026-12-10T22:40:11.001Z",
+      "status": "queued",
+      "sources": [
+        {
+          "kind": "x",
+          "name": "As Seen On X.com",
+          "url": "https://x.com/i/web/status/2131119873803612293",
+          "postId": "2131119873803612293",
+          "postedAt": "2026-12-10T20:12:26.000Z"
+        }
+      ],
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0
+      },
+      "demoHints": [],
+      "demoLinks": [],
+      "lastSeenAt": "2026-12-10T22:40:11.001Z"
     }
   },
   "lastRun": {
@@ -118983,14 +119476,32 @@
     "2129027807074488538",
     "2129026153986043988",
     "2128983224202436774",
-    "2128983053770891554"
+    "2128983053770891554",
+    "2131152698418348400",
+    "2131151260430840266",
+    "2131149680318824792",
+    "2131148066262520169",
+    "2131147852974100589",
+    "2131146088287543377",
+    "2131144961072500886",
+    "2131142491323904051",
+    "2131139705655992617",
+    "2131134802950799550",
+    "2131132501179474162",
+    "2131131227772186740",
+    "2131130572198363255",
+    "2131125816343839001",
+    "2131123830466789516",
+    "2131121696795173151",
+    "2131121678725902378",
+    "2131119873803612293"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
-      "posts": 1024,
-      "uniquePosts": 619,
-      "newCandidates": 441,
+      "posts": 1042,
+      "uniquePosts": 637,
+      "newCandidates": 459,
       "validationAttempts": 223,
       "accepted": 75
     },
