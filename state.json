@@ -2,7 +2,7 @@
   "schema": 1,
   "reservedUsd": 42.44,
   "requests": 250,
-  "queryTurn": 85,
+  "queryTurn": 86,
   "queries": {
     "7c3cb66ff5244ce6": {
       "query": "url:github.com (demo OR playground OR \"live preview\" OR \"try it\") -is:retweet",
@@ -118157,30 +118157,24 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-12T22:08:56.213Z",
-    "postsRead": 34,
-    "reservedUsd": 0.35,
-    "stopped": null,
+    "at": "2026-12-13T21:32:16.057Z",
+    "postsRead": 10,
+    "reservedUsd": 0.1,
+    "stopped": "credit_reserve_reached",
     "candidateCount": 1991,
-    "newCandidates": 9,
+    "newCandidates": 0,
     "postLimit": 50,
     "queries": [
       {
-        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
         "endpoint": "recent",
-        "postsRead": 18,
+        "postsRead": 10,
         "newCandidates": 0
-      },
-      {
-        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
-        "endpoint": "all",
-        "postsRead": 16,
-        "newCandidates": 9
       }
     ]
   },
-  "lastFreeBalanceUsd": 2.1,
-  "lastTotalBalanceUsd": 2.1,
+  "lastFreeBalanceUsd": 2.05,
+  "lastTotalBalanceUsd": 2.05,
   "coverageGaps": [
     {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
