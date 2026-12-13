@@ -42,7 +42,8 @@
       },
       "recent": {
         "start": "2026-12-06T21:33:02.867Z",
-        "end": "2026-12-10T22:39:32.367Z"
+        "end": "2026-12-10T22:39:32.367Z",
+        "nextToken": "b26v89c19zqg8o3juzrvj1m4tj2aoiqgs0fb3fm3r09z1"
       }
     },
     "2c0438e5283099cf": {
@@ -116476,7 +116477,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "thestageai/applesdk": {
       "full": "TheStageAI/AppleSDK",
@@ -116508,7 +116509,7 @@
           "repository": "TheStageAI/AppleSDK"
         }
       ],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "sadlil/gravitybot": {
       "full": "sadlil/gravitybot",
@@ -116532,7 +116533,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "aknozcn/open-ios": {
       "full": "aknozcn/open-ios",
@@ -116556,7 +116557,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "albertgit360/stratmint": {
       "full": "AlbertGit360/stratmint",
@@ -116588,7 +116589,7 @@
           "repository": "AlbertGit360/stratmint"
         }
       ],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "pyurah/right-order": {
       "full": "Pyurah/right-order",
@@ -116605,10 +116606,10 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 4,
-        "reposts": 3,
+        "likes": 27,
+        "reposts": 10,
         "replies": 1,
-        "quotes": 0
+        "quotes": 1
       },
       "demoHints": [
         "https://discord.com/invite/pRCx97ausk",
@@ -116626,7 +116627,7 @@
           "repository": "Pyurah/right-order"
         }
       ],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "lofp34/dictee-libre": {
       "full": "Lofp34/dictee-libre",
@@ -116645,12 +116646,12 @@
       "engagement": {
         "likes": 0,
         "reposts": 0,
-        "replies": 0,
+        "replies": 1,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "genixpro/personascore": {
       "full": "genixpro/personascore",
@@ -116688,7 +116689,7 @@
           "repository": "genixpro/personascore"
         }
       ],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "onehouseinc/spurdb": {
       "full": "onehouseinc/spurDB",
@@ -116705,14 +116706,14 @@
       ],
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
       "engagement": {
-        "likes": 0,
+        "likes": 3,
         "reposts": 0,
         "replies": 0,
         "quotes": 0
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "greenenergy1/playr-tauri": {
       "full": "GreenEnergy1/playr-tauri",
@@ -116736,7 +116737,7 @@
       },
       "demoHints": [],
       "demoLinks": [],
-      "lastSeenAt": "2026-12-10T22:40:11.001Z"
+      "lastSeenAt": "2026-12-13T21:32:10.403Z"
     },
     "alike001/renew": {
       "full": "Alike001/renew",
@@ -120828,16 +120829,6 @@
     "2129559391024087233",
     "2128983224202436774",
     "2128983053770891554",
-    "2131152698418348400",
-    "2131151260430840266",
-    "2131149680318824792",
-    "2131148066262520169",
-    "2131147852974100589",
-    "2131146088287543377",
-    "2131144961072500886",
-    "2131142491323904051",
-    "2131139705655992617",
-    "2131134802950799550",
     "2131132501179474162",
     "2131131227772186740",
     "2131130572198363255",
@@ -120924,12 +120915,22 @@
     "2102456049517375852",
     "2102452788076712167",
     "2102449379307086013",
-    "2102447552503201967"
+    "2102447552503201967",
+    "2131152698418348400",
+    "2131151260430840266",
+    "2131149680318824792",
+    "2131148066262520169",
+    "2131147852974100589",
+    "2131146088287543377",
+    "2131144961072500886",
+    "2131142491323904051",
+    "2131139705655992617",
+    "2131134802950799550"
   ],
   "queryStats": {
     "f8d2a335d3f40831": {
       "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
-      "posts": 1059,
+      "posts": 1069,
       "uniquePosts": 654,
       "newCandidates": 467,
       "validationAttempts": 223,
