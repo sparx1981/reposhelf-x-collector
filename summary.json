@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "runId": "51794346244",
-  "checkedAt": "2026-12-25T13:45:04.744Z",
+  "runId": "51951155850",
+  "checkedAt": "2026-12-26T12:59:56.892Z",
   "collection": {
-    "at": "2026-12-25T13:44:41.075Z",
+    "at": "2026-12-26T12:59:56.832Z",
     "postsRead": 0,
     "newCandidates": 0,
     "candidateCount": 1991,
@@ -11,7 +11,7 @@
     "postLimit": 50,
     "queries": [
       {
-        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
         "endpoint": "recent",
         "postsRead": 0,
         "newCandidates": 0
