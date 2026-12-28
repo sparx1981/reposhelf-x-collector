@@ -2,7 +2,7 @@
   "schema": 1,
   "reservedUsd": 42.44,
   "requests": 250,
-  "queryTurn": 100,
+  "queryTurn": 101,
   "queries": {
     "7c3cb66ff5244ce6": {
       "query": "url:github.com (demo OR playground OR \"live preview\" OR \"try it\") -is:retweet",
@@ -41,8 +41,8 @@
         "nextToken": "b26v89c19zqg8o3juzixgs71pd1uny1peeaeubnremd19"
       },
       "recent": {
-        "start": "2026-12-18T13:45:39.390Z",
-        "end": "2026-12-19T12:02:38.263Z"
+        "start": "2026-12-21T16:37:53.918Z",
+        "end": "2026-12-28T16:36:23.918Z"
       }
     },
     "2c0438e5283099cf": {
@@ -118155,7 +118155,7 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-27T13:14:33.055Z",
+    "at": "2026-12-28T16:36:54.589Z",
     "postsRead": 0,
     "reservedUsd": 0,
     "stopped": "credit_reserve_reached",
@@ -118164,7 +118164,7 @@
     "postLimit": 50,
     "queries": [
       {
-        "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
+        "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
         "endpoint": "recent",
         "postsRead": 0,
         "newCandidates": 0
@@ -118858,6 +118858,11 @@
       "query": "url:github.com (demo OR playground OR \"try online\" OR \"live app\" OR \"live demo\" OR \"interactive demo\") -is:retweet",
       "start": "2026-12-19T13:00:55.961Z",
       "end": "2026-12-20T13:15:31.659Z"
+    },
+    {
+      "query": "url:github.com (\"try it\" OR \"live preview\" OR \"try now\" OR \"deployed\" OR \"web app\") -is:retweet",
+      "start": "2026-12-18T13:45:39.390Z",
+      "end": "2026-12-21T16:37:53.918Z"
     }
   ],
   "postIds": [
